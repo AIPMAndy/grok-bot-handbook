@@ -1,17 +1,17 @@
 # Grok Bot 订阅、登录与每周用量｜防买错版
 
-> **重要：套餐可能调整。** 本页对照 2026-10-21 可访问的 [Cursor 官方计划矩阵](https://cursor.com/help/grok-bot/plans)、[x.ai 产品入口](https://x.ai/bot)。**不要把本页当结账报价单**。
+> 2026-12-12 核对了[订阅权益](https://docs.x.ai/x-subscription/grok-bot)和[官方 FAQ](https://docs.x.ai/grok-bot/faq)。旧教材中的 Cursor 登录与计费路径，请按现行页面里的 Grok Build 账户核对。产品名称、套餐和额度可能调整，实际账单以本人账户为准。
 
 ## 第一步：先判断属于哪种体系
 
 | 你看到的账户/套餐 | Grok Bot 访问情况 | 具体怎么做 | 用量与费用判断 |
 |---|---|---|---|
-| 新版 **The X Subscription Premium / Super / Ultra** | 官方显示包含 | 使用对应账户登录 Grok Bot；不走旧版关联流程 | 与订阅相关产品共享每周用量池；额外使用看当前预付/充值政策 |
+| 新版 **The X Subscription Premium / Super / Ultra** | 官方显示包含 | 使用对应账户登录 Grok Bot；不走旧版关联流程 | Grok、Grok Bot 与 Grok Build 共享每周用量池；额外使用看当前预付/充值政策 |
 | 新版 **The X Subscription Plus / Free** | 官方显示不包含 | 在官方账单页检查升级选项 | 不要为了 Bot 盲目续费无权限计划 |
-| 旧版 **Cursor Pro / Pro+ / Ultra**（付费） | 官方显示符合条件 | 用匹配 Cursor 账户登录 | 旧版额度和按需设置独立查看 |
-| 旧版 **Cursor Teams** | 官方显示符合条件，但旧政策可能例外 | 企业成员使用对应工作账户；必要时问管理员 | 额度依组织计划，先看后台 |
-| 旧版 Cursor 通过 **SuperGrok / SuperGrok Plus / Heavy** 获资格 | 仅在符合关联规则时 | 由 Grok Bot 官方入口完成账户关联 | 和新套餐用量机制可能不同 |
-| 旧版 Cursor 通过 **X Premium+** 关联 | 官方目前列有此授权路径 | 先确认自己真的是 Premium+，不是普通 X Premium | 不可擅自推定所有 X 计划都有权益 |
+| 旧版 **Grok Build Pro / Pro+ / Ultra**（付费） | 官方显示符合条件 | 用匹配的 Grok Build 账户登录 | 旧版额度和按需设置独立查看 |
+| 旧版 **Grok Build Teams** | 自助 Teams 可用，企业席位需单独确认 | 企业成员使用对应工作账户；必要时问管理员 | 额度依组织计划，先看后台 |
+| 旧版 Grok Build 通过 **SuperGrok / SuperGrok Plus / Heavy** 获资格 | 仅在符合关联规则时 | 先核对两个账户，关联后无法自行解绑 | 和新套餐用量机制可能不同 |
+| 旧版 Grok Build 通过 **X Premium+** 关联 | 官方目前列有此授权路径 | 先确认自己真的是 Premium+，不是普通 X Premium | 不可擅自推定所有 X 计划都有权益 |
 | 旧版企业与 Grok Business | 需按席位与企业配置核实 | 由组织管理员/官方页面核对 | 依组织后台计算 |
 
 **极易混淆：** 新版的 **The X Subscription Premium** 与社交平台旧名称 **X Premium / X Premium+** 不等价。“Premium”三个字一样不代表权益一样。
@@ -38,4 +38,4 @@
 
 **场景 C**：公司账号打不开，但私人付费账户能进。答：先看组织权限/SSO/Legacy Privacy Mode；不要私自绕过组织策略。
 
-**真实费用表**：只从本人登录的账单页读取，本文不固定写美元/月金额。最后核对日期 2026-10-21。
+**真实费用表**：只从本人登录的账单页读取，本文不固定写美元/月金额。订阅说明核对日期 2026-12-12。

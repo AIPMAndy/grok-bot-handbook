@@ -18,7 +18,7 @@ results=[]
 with sync_playwright() as pw:
     browser=pw.chromium.launch(headless=True,executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage'])
     for name,w,h in [('mobile-320',320,750),('mobile-375',375,812),('mobile-390',390,844),('mobile-430',430,932),('tablet',768,1024),('desktop',1440,900)]:
-        page=browser.new_page(viewport={'width':w,'height':h},accept_downloads=True)
+        page=browser.new_page(locale='zh-CN',viewport={'width':w,'height':h},accept_downloads=True)
         errors=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.set_content(html,wait_until='load')

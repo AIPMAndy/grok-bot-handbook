@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "reviewed_at": "2026-11-24",
-  "verification_scope": "2026-11-24 逐条复读 xAI / Grok Bot 官方公开说明；C-003 原 Cursor plans 页被访问端拒绝（403），改用可读取的 docs.x.ai/grok-bot/faq 交叉核对。仅 L1 官方资料，未登录用户账户、未运行 Bot。",
+  "reviewed_at": "2026-12-12",
+  "verification_scope": "2026-12-12 对照 The X Subscription 说明与 Grok Bot FAQ，复核 C-001 至 C-003。其他条目沿用 2026-11-24 的公开资料记录。未登录账户或运行 Bot。",
   "claims": [
     {
       "id": "C-001",
@@ -13,11 +13,17 @@
         "README.md"
       ],
       "risk": "high",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-12",
       "max_age_days": 14,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 The X Subscription 页面确认 Premium、Super、Ultra 含 Grok Bot，Plus 不含；Free 非订阅权益。"
+      "verification_note": "官方订阅说明列出 Premium、Super、Ultra，FAQ 明确 Plus 与 Free 不包含。两处均按 The X Subscription 口径。",
+      "prior_review": {
+        "claim": "新版 The X Subscription Premium/Super/Ultra 包含 Grok Bot；Free/Plus 不包含",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 The X Subscription 页面确认 Premium、Super、Ultra 含 Grok Bot，Plus 不含；Free 非订阅权益。"
+      },
+      "cross_reference": "https://docs.x.ai/grok-bot/faq"
     },
     {
       "id": "C-002",
@@ -29,26 +35,37 @@
         "README.md"
       ],
       "risk": "high",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-12",
       "max_age_days": 14,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 The X Subscription 页面说明 Grok、Grok Bot、Cursor 共享同一每周额度。"
+      "verification_note": "新订阅的 Grok、Grok Bot、Grok Build 共用每周额度。超出部分请在账户账单页核对。",
+      "prior_review": {
+        "claim": "新版 Grok Bot 使用与其他产品共享的每周用量池，非独立赠送池",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 The X Subscription 页面说明 Grok、Grok Bot、Cursor 共享同一每周额度。"
+      },
+      "cross_reference": "https://docs.x.ai/grok-bot/faq"
     },
     {
       "id": "C-003",
       "topic": "legacy-access",
-      "claim": "付费旧版 Cursor 和指定 SuperGrok/X Premium+ 关联账户有单独资格规则",
+      "claim": "旧版 Grok Build（早期手册称 Cursor）付费方案和部分 SuperGrok / X Premium+ 个人订阅适用独立规则",
       "official_url": "https://docs.x.ai/grok-bot/faq",
       "local_documents": [
         "docs/BILLING-AND-ACCESS.md"
       ],
       "risk": "high",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-12",
       "max_age_days": 14,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 Grok Bot FAQ 说明旧 Cursor 付费计划与特定 SuperGrok/X Premium+ 账号关联规则；旧 cursor.com/help/grok-bot/plans 因 403 未采用。"
+      "verification_note": "FAQ 列出旧版 Grok Build 个人付费方案、自助 Teams 及符合条件的个人订阅关联路径。旧教程沿用 Cursor 名称，具体访问权限以本人账户为准。",
+      "prior_review": {
+        "claim": "付费旧版 Cursor 和指定 SuperGrok/X Premium+ 关联账户有单独资格规则",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 Grok Bot FAQ 说明旧 Cursor 付费计划与特定 SuperGrok/X Premium+ 账号关联规则；旧 cursor.com/help/grok-bot/plans 因 403 未采用。"
+      }
     },
     {
       "id": "C-004",

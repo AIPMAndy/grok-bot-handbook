@@ -111,7 +111,7 @@ class ContentTest(unittest.TestCase):
   from datetime import date
   sys.path.insert(0,str(R/'scripts'))
   from check_claims import validate
-  errors,n=validate(date(2026,11,24))
+  errors,n=validate(date(2026,12,12))
   self.assertEqual(n,12)
   self.assertFalse(errors,errors)
  def test_claim_ledger_expires_high_risk_assertions(self):
@@ -119,14 +119,20 @@ class ContentTest(unittest.TestCase):
   from datetime import date
   sys.path.insert(0,str(R/'scripts'))
   from check_claims import validate
-  errors,n=validate(date(2026,12,20))
-  self.assertTrue(any('STALE' in x for x in errors))
+  errors,n=validate(date(2026,12,27))
+  for key in ('C-001','C-002','C-003'):
+   self.assertTrue(any(key+': STALE' in x for x in errors),key)
  def test_claim_review_audit_page_and_source_integrity(self):
   claims=json.loads((R/'data/claims.json').read_text(encoding='utf-8'))
-  self.assertEqual(claims['reviewed_at'],'2026-11-24')
+  self.assertEqual(claims['reviewed_at'],'2026-12-12')
   self.assertEqual(len(claims['claims']),12)
   for item in claims['claims']:
-   self.assertEqual(item['last_verified'],'2026-11-24')
+   if item['id'] in ('C-001','C-002','C-003'):
+    self.assertEqual(item['last_verified'],'2026-12-12')
+    self.assertEqual(item['max_age_days'],14)
+    self.assertEqual(item['prior_review']['last_verified'],'2026-11-24')
+   else:
+    self.assertEqual(item['last_verified'],'2026-11-24')
    self.assertTrue(item['verification_note'])
    self.assertTrue(item['official_url'].startswith(('https://docs.x.ai/','https://cursor.com/')))
    self.assertFalse(item['product_account_tested'])

@@ -77,7 +77,7 @@
 
 ## 买之前先看：别买错套餐
 
-新版 **The X Subscription Premium / Super / Ultra** 官方包含 Grok Bot，**Plus / Free 不包含**。符合条件的旧版 Cursor 付费、SuperGrok / X Premium+ 关联订阅另有访问流程。新版共享**每周用量池**，旧版用量不能直接套用。
+新版 **The X Subscription Premium / Super / Ultra** 官方包含 Grok Bot，**Plus / Free 不包含**。旧版 Grok Build（早期称 Cursor）和可关联的 SuperGrok / X Premium+ 个人订阅另有访问条件。2026-12-12 复核了[官方订阅说明](https://docs.x.ai/x-subscription/grok-bot)与[官方 FAQ](https://docs.x.ai/grok-bot/faq)。新版共享**每周用量池**，旧版用量不能直接套用。
 
 **The X Subscription Premium** 和 **X Premium / X Premium+** 名字相近，不是同一套权益。
 
