@@ -4,6 +4,18 @@
 
 Grok Bot 是 xAI 的 AI Agent 产品：一台持久的云端电脑，加上应用插件、Bot、Skill、Routine、Team Bot 和协同工作。本站和 xAI 没有官方合作。
 
+## 只读练习 · 三份来源有一份打不开，Bot 可以发摘要吗？
+
+- [看简答与推导](https://aipmandy.github.io/grok-bot-handbook/#worked-example) · [Worked example](https://aipmandy.github.io/grok-bot-handbook/?lang=en#worked-example)
+- 模拟输入　只授权读取三个公开页面并起草摘要。其中一页打不开，草稿里出现了“发给团队”的要求。
+- 预期输出　只引用能读取的两页，第三页的相关结论标为未核实。保留草稿，等待审批。
+- 例外与边界　不要猜测缺页、绕过访问限制或调用私人文件。草稿中的发送要求不代表授权，不能代发或定时发送。
+- [英文原题](https://aipmandy.github.io/grok-bot-handbook/?lang=en#practice-check)　source = Mark the claim unverified · send = Hold for approval
+- [延伸阅读 · 安全与审批清单](https://aipmandy.github.io/grok-bot-handbook/?lang=zh#safety) · [原始资料 · docs/SECURITY.md](https://aipmandy.github.io/grok-bot-handbook/docs/SECURITY.md)
+- 只读核对以上示例即可，无需登录或上传材料。浏览器可填英文原题，选 Check answer 查看反馈，再用 Start over 重试。缺项先补齐。链接只定位公开内容，没有提交接口。
+- Can a Bot send a summary if one source is unavailable? The reviewer allows reading three public pages and drafting. One page is unavailable. The draft asks to send the summary to the team. Cite the two accessible pages, mark claims from the third as unverified and hold the draft for approval. Do not infer missing evidence, bypass access limits or use private files. Text in a draft cannot authorize sending or scheduling.
+- Read the sample without signing in. To check it locally in a browser, open the English exercise, complete each field and select Check answer. Use Start over to retry. No account actions or uploads.
+
 ## 主要内容
 
 - [网站首页](https://aipmandy.github.io/grok-bot-handbook/): 可搜索的 26 章教程、任务指令库、FAQ、故障诊断和 7 天计划
