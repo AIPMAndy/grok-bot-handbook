@@ -44,3 +44,8 @@ Grok Bot 是 xAI 的 AI Agent 产品：一台持久的云端电脑，加上应�
 - [OpenClaw Skills 中文精选](https://github.com/AIPMAndy/awesome-openclaw-skills-CN): 2868 个 OpenClaw Skills 分类整理，附国产模型接入指南
 - [FreeToken](https://github.com/AIPMAndy/FreeToken): 免费 AI API、免费大模型 API 额度合集
 - [失业自救开源手册](https://github.com/AIPMAndy/how-to-survive-unemployment): 失业怎么办、被裁员后怎么办：补偿、失业金、医保社保和现金流
+
+## 机器可读资源 / Machine-readable
+
+- [全站目录 catalog.json](https://aipmandy.github.io/catalog.json)：全部开源手册与免费工具入口（名称、用途、链接）。
+- [AI 使用指南 AGENTS.md](https://aipmandy.github.io/AGENTS.md)：给 AI Agent 的事实、用法与引用规则。
