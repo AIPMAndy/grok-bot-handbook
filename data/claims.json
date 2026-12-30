@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "reviewed_at": "2026-12-12",
-  "verification_scope": "2026-12-12 对照 The X Subscription 说明与 Grok Bot FAQ，复核 C-001 至 C-003。其他条目沿用 2026-11-24 的公开资料记录。未登录账户或运行 Bot。",
+  "reviewed_at": "2026-12-30",
+  "verification_scope": "2026-12-30 对照 The X Subscription 说明、Grok Bot FAQ 及其他官方文档页，逐条复核 C-001 至 C-012。未登录账户或运行 Bot。",
   "claims": [
     {
       "id": "C-001",
@@ -13,15 +13,15 @@
         "README.md"
       ],
       "risk": "high",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-30",
       "max_age_days": 14,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
       "verification_note": "官方订阅说明列出 Premium、Super、Ultra，FAQ 明确 Plus 与 Free 不包含。两处均按 The X Subscription 口径。",
       "prior_review": {
         "claim": "新版 The X Subscription Premium/Super/Ultra 包含 Grok Bot；Free/Plus 不包含",
-        "last_verified": "2026-11-24",
-        "verification_note": "官方 The X Subscription 页面确认 Premium、Super、Ultra 含 Grok Bot，Plus 不含；Free 非订阅权益。"
+        "last_verified": "2026-12-12",
+        "verification_note": "官方订阅说明列出 Premium、Super、Ultra，FAQ 明确 Plus 与 Free 不包含。两处均按 The X Subscription 口径。"
       },
       "cross_reference": "https://docs.x.ai/grok-bot/faq"
     },
@@ -35,15 +35,15 @@
         "README.md"
       ],
       "risk": "high",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-30",
       "max_age_days": 14,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
       "verification_note": "新订阅的 Grok、Grok Bot、Grok Build 共用每周额度。超出部分请在账户账单页核对。",
       "prior_review": {
         "claim": "新版 Grok Bot 使用与其他产品共享的每周用量池，非独立赠送池",
-        "last_verified": "2026-11-24",
-        "verification_note": "官方 The X Subscription 页面说明 Grok、Grok Bot、Cursor 共享同一每周额度。"
+        "last_verified": "2026-12-12",
+        "verification_note": "新订阅的 Grok、Grok Bot、Grok Build 共用每周额度。超出部分请在账户账单页核对。"
       },
       "cross_reference": "https://docs.x.ai/grok-bot/faq"
     },
@@ -56,15 +56,15 @@
         "docs/BILLING-AND-ACCESS.md"
       ],
       "risk": "high",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-30",
       "max_age_days": 14,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
       "verification_note": "FAQ 列出旧版 Grok Build 个人付费方案、自助 Teams 及符合条件的个人订阅关联路径。旧教程沿用 Cursor 名称，具体访问权限以本人账户为准。",
       "prior_review": {
-        "claim": "付费旧版 Cursor 和指定 SuperGrok/X Premium+ 关联账户有单独资格规则",
-        "last_verified": "2026-11-24",
-        "verification_note": "官方 Grok Bot FAQ 说明旧 Cursor 付费计划与特定 SuperGrok/X Premium+ 账号关联规则；旧 cursor.com/help/grok-bot/plans 因 403 未采用。"
+        "claim": "旧版 Grok Build（早期手册称 Cursor）付费方案和部分 SuperGrok / X Premium+ 个人订阅适用独立规则",
+        "last_verified": "2026-12-12",
+        "verification_note": "FAQ 列出旧版 Grok Build 个人付费方案、自助 Teams 及符合条件的个人订阅关联路径。旧教程沿用 Cursor 名称，具体访问权限以本人账户为准。"
       }
     },
     {
@@ -77,11 +77,16 @@
         "docs/CAPABILITY-MATRIX.md"
       ],
       "risk": "critical",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 computer-and-apps 文档明确同一用户的 Bots 共享云电脑、浏览器 Cookie、文件和命令行凭证。"
+      "verification_note": "官方 computer-and-apps 文档明确同一用户的 Bots 共享云电脑、浏览器 Cookie、文件和命令行凭证。",
+      "prior_review": {
+        "claim": "同一账户下多个 Bot 共用文件、Cookie、浏览器登录和命令行凭据",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 computer-and-apps 文档明确同一用户的 Bots 共享云电脑、浏览器 Cookie、文件和命令行凭证。"
+      }
     },
     {
       "id": "C-005",
@@ -92,11 +97,16 @@
         "docs/APPROVAL-RUNBOOK.md"
       ],
       "risk": "critical",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方审批文档明确既已执行的操作不可由审批逆转，建议人工审核动作与参数。"
+      "verification_note": "官方审批文档明确既已执行的操作不可由审批逆转，建议人工审核动作与参数。",
+      "prior_review": {
+        "claim": "审批不可撤销先前已执行的动作；高影响操作需审阅目标和参数",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方审批文档明确既已执行的操作不可由审批逆转，建议人工审核动作与参数。"
+      }
     },
     {
       "id": "C-006",
@@ -107,11 +117,16 @@
         "guides/START-HERE.md"
       ],
       "risk": "critical",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方入门文档要求单点登录等不能由安全表单处理的步骤由用户接管电脑；密码可由 Secure Form 提供。"
+      "verification_note": "官方入门文档要求单点登录等不能由安全表单处理的步骤由用户接管电脑；密码可由 Secure Form 提供。",
+      "prior_review": {
+        "claim": "密码等凭据应走 Secure Form 等安全流程；单点登录与需要本人操作的步骤由用户接管电脑完成",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方入门文档要求单点登录等不能由安全表单处理的步骤由用户接管电脑；密码可由 Secure Form 提供。"
+      }
     },
     {
       "id": "C-007",
@@ -122,11 +137,16 @@
         "docs/CAPABILITY-MATRIX.md"
       ],
       "risk": "high",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方技能与例程文档公开例程数、运行历史、最小时间间隔和频率限制，但数字随版本变化。"
+      "verification_note": "官方技能与例程文档公开例程数、运行历史、最小时间间隔和频率限制，但数字随版本变化。",
+      "prior_review": {
+        "claim": "单 Bot 例程数、最近运行记录及运行间隔存在官方规则，应逐次核实",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方技能与例程文档公开例程数、运行历史、最小时间间隔和频率限制，但数字随版本变化。"
+      }
     },
     {
       "id": "C-008",
@@ -137,11 +157,16 @@
         "docs/CAPABILITY-MATRIX.md"
       ],
       "risk": "medium",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 45,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方技能与例程文档明确 Teach a task 可能逐步开放，不能默认每个账户均有。"
+      "verification_note": "官方技能与例程文档明确 Teach a task 可能逐步开放，不能默认每个账户均有。",
+      "prior_review": {
+        "claim": "Teach a task 可能逐步开放，并非所有账户都能看到",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方技能与例程文档明确 Teach a task 可能逐步开放，不能默认每个账户均有。"
+      }
     },
     {
       "id": "C-009",
@@ -152,11 +177,16 @@
         "docs/CAPABILITY-MATRIX.md"
       ],
       "risk": "high",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 Team Bots 文档明确 Team Bot 共享与个人 Bot 配置分享的协作边界与凭证使用范围。"
+      "verification_note": "官方 Team Bots 文档明确 Team Bot 共享与个人 Bot 配置分享的协作边界与凭证使用范围。",
+      "prior_review": {
+        "claim": "Team Bot 共享使用与公开分享个人 Bot 配置的权限、数据和凭证范围不同",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 Team Bots 文档明确 Team Bot 共享与个人 Bot 配置分享的协作边界与凭证使用范围。"
+      }
     },
     {
       "id": "C-010",
@@ -167,11 +197,16 @@
         "docs/CAPABILITY-MATRIX.md"
       ],
       "risk": "medium",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 45,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 FAQ 列明 macOS、Windows、Linux、iOS 18+、Android 9+ 及 iPadOS 18+。"
+      "verification_note": "官方 FAQ 列明 macOS、Windows、Linux、iOS 18+、Android 9+ 及 iPadOS 18+。",
+      "prior_review": {
+        "claim": "Grok Bot 桌面及移动端支持范围和最低系统版本应以官方页面为准",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 FAQ 列明 macOS、Windows、Linux、iOS 18+、Android 9+ 及 iPadOS 18+。"
+      }
     },
     {
       "id": "C-011",
@@ -182,11 +217,16 @@
         "docs/SECURITY.md"
       ],
       "risk": "critical",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方 FAQ 明确删除 Bot 不自动删除共享电脑上的文件及登录。"
+      "verification_note": "官方 FAQ 明确删除 Bot 不自动删除共享电脑上的文件及登录。",
+      "prior_review": {
+        "claim": "删除 Bot 与清理共享云电脑登录状态、文件是两个不同操作",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方 FAQ 明确删除 Bot 不自动删除共享电脑上的文件及登录。"
+      }
     },
     {
       "id": "C-012",
@@ -197,11 +237,16 @@
         "docs/OPERATIONS-PLAYBOOK.md"
       ],
       "risk": "critical",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "max_age_days": 30,
       "evidence_level": "L1_official_documentation",
       "product_account_tested": false,
-      "verification_note": "官方技能与例程文档明确 Test 可执行真实的网页、文件和连接应用动作。"
+      "verification_note": "官方技能与例程文档明确 Test 可执行真实的网页、文件和连接应用动作。",
+      "prior_review": {
+        "claim": "例程测试可能涉及真实外部动作，不能默认理解为隔离沙盒",
+        "last_verified": "2026-11-24",
+        "verification_note": "官方技能与例程文档明确 Test 可执行真实的网页、文件和连接应用动作。"
+      }
     }
   ]
 }

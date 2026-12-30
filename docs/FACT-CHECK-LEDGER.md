@@ -1,6 +1,6 @@
 # 官方事实主张台账｜v3
 
-> 最近一次公开文档核验：**2026-11-24**（历史初稿 2026-10-21）。核验对象为 xAI / Grok Bot 的官方公开说明，**不等于**作者本人持账号复现。机器可读原始台账：[`data/claims.json`](../data/claims.json)。
+> 最近一次公开文档核验：**2026-12-30**（上次 2026-12-12 复核 C-001 至 C-003，更早 2026-11-24 首轮）。核验对象为 xAI / Grok Bot 的官方公开说明，**不等于**作者本人持账号复现。机器可读原始台账：[`data/claims.json`](../data/claims.json)。
 
 ## 怎么维护
 
@@ -53,3 +53,17 @@
 **发布与 PDF 边界**：2026-11-13 的 97 页 PDF 沿用原始出版物，未将本次官网复核直接宣称为 PDF 内容同步更新；其文内动态计费/安全细节需要下次从 Markdown 权威源重生成并完成逐页文本与人工视觉 QA。官方 L1 记录不能替代 iOS/Android 真机、VoiceOver/TalkBack 或产品账号实测。
 
 [查看站内来源核验工作台](../source-audit.html)。
+
+## 2026-12-30 公开文档复核记录
+
+逐项打开 7 个官方文档页（docs.x.ai 均 301 跳转至 docs.grok.com 对应页面，返回 200），确认 12 条主张的表述仍与官方说明一致；本轮仍为 L1 文档复核，未登录账户或运行 Bot。
+
+- C-001/C-002：The X Subscription 页面仍写明 Premium、Super、Ultra 包含 Grok Bot，Plus 不包含，用量来自 Grok / Grok Bot / Grok Build 共享每周额度池。
+- C-003：FAQ 仍区分新版 The X Subscription 与旧版 Grok Build 付费方案、个人 SuperGrok / X Premium+ 关联账户及自助 Teams 的规则。
+- C-004：Use the computer and apps 仍说明同一账户下的 Bot 共用浏览器 Cookie、登录会话、文件与命令行凭据。
+- C-005：Approvals, security, and privacy 仍说明审批只控制当前动作，不逆转已完成的操作。
+- C-006：Get started 仍说明密码走 Secure Form / 密码管理器，单点登录按 Grok Build 账户处理。
+- C-007/C-008/C-012：Skills and routines 仍说明例程数量与频率以 Limits 页面为准、Teach a task 仅在可用时出现、Test 会执行真实外部操作。
+- C-009：Team Bots 仍说明团队共享 Bot 与个人聊天、应用和密钥的边界不同。
+- C-010：FAQ 仍列出桌面（macOS / Windows / Linux）与移动端（iOS / Android）支持范围。
+- C-011：FAQ 仍说明删除 Bot 只移除配置、会话与例程，共享电脑上的文件和登录状态可能保留。
